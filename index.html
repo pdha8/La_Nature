@@ -7,162 +7,480 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>La Nature – Les forêts du monde</title>
     <meta name="description" content="Partez à la découverte de cinq forêts du monde : Chine, Japon, Afrique, Brésil et Serbie.">
+    <meta name="theme-color" content="#111c15">
+
+    <!-- Aperçu quand le lien est partagé sur les réseaux sociaux -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="La Nature – Les forêts du monde">
+    <meta property="og:description" content="Cinq forêts à découvrir : Chine, Japon, Afrique, Brésil et Serbie.">
+    <meta property="og:url" content="https://pdha8.github.io/La_Nature/">
+    <meta property="og:image" content="https://pdha8.github.io/La_Nature/china.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
     <link rel="stylesheet" href="style.css">
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <script>document.documentElement.classList.add('js');</script>
 </head>
 
 <body>
-    <header class="header">
-        <a href="#" class="logo">Tour.</a>
+    <a class="skip-link" href="#destinations">Aller au contenu</a>
 
-        <div class="social-media">
-            <a href="#" aria-label="Twitter"><i class='bx bxl-twitter'></i></a>
-            <a href="#" aria-label="Facebook"><i class='bx bxl-facebook-circle'></i></a>
-            <a href="#" aria-label="Instagram"><i class='bx bxl-instagram-alt'></i></a>
-            <a href="#" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+    <header class="header">
+        <a href="#accueil" class="logo">Tour.</a>
+
+        <div class="social-media" role="group" aria-label="Partager le site">
+            <a href="https://twitter.com/intent/tweet?text=La%20Nature%20%E2%80%93%20cinq%20for%C3%AAts%20du%20monde%20%C3%A0%20d%C3%A9couvrir&amp;url=https%3A%2F%2Fpdha8.github.io%2FLa_Nature%2F" target="_blank" rel="noopener" aria-label="Partager sur X (Twitter)"><i class='bx bxl-twitter'></i></a>
+            <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpdha8.github.io%2FLa_Nature%2F" target="_blank" rel="noopener" aria-label="Partager sur Facebook"><i class='bx bxl-facebook-circle'></i></a>
+            <a href="https://wa.me/?text=La%20Nature%20%E2%80%93%20cinq%20for%C3%AAts%20du%20monde%20%C3%A0%20d%C3%A9couvrir%20https%3A%2F%2Fpdha8.github.io%2FLa_Nature%2F" target="_blank" rel="noopener" aria-label="Partager sur WhatsApp"><i class='bx bxl-whatsapp'></i></a>
+            <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fpdha8.github.io%2FLa_Nature%2F" target="_blank" rel="noopener" aria-label="Partager sur LinkedIn"><i class='bx bxl-linkedin'></i></a>
         </div>
 
-        <nav class="navbar">
-            <a href="#">Destinations</a>
-            <a href="#">Réservation</a>
-            <a href="#">Services</a>
-            <a href="#">Contact</a>
+        <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu">
+            <i class='bx bx-menu'></i>
+        </button>
+
+        <nav class="navbar" id="menu" aria-label="Menu principal">
+            <a href="#destinations">Destinations</a>
+            <a href="#reservation">Réservation</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
         </nav>
     </header>
 
-    <section class="banner">
-        <div class="slider">
+    <main>
+        <!-- ===================== Diaporama ===================== -->
+        <section class="banner" id="accueil" aria-roledescription="carrousel" aria-label="Cinq forêts du monde">
+            <h1 class="visually-hidden">La Nature – Les forêts du monde</h1>
 
-            <div class="slide active">
-                <img src="china.jpg" alt="Forêt subtropicale dense en Chine">
-                <div class="left-info">
-                    <div class="penetrte-blur">
-                        <h1>Chi</h1>
+            <div class="slider" aria-live="off">
+
+                <div class="slide active" role="group" aria-roledescription="diapositive" aria-label="1 sur 5">
+                    <img src="china.jpg" alt="Forêt subtropicale dense en Chine" width="1920" height="1080" fetchpriority="high">
+                    <div class="left-info">
+                        <div class="penetrte-blur" aria-hidden="true">
+                            <h1>Chi</h1>
+                        </div>
+                        <div class="content">
+                            <h3>01. Forêt de Chine</h3>
+                            <p>
+                                Dans le sud de la Chine, la forêt subtropicale forme un écosystème
+                                dense et foisonnant de bambous, de rhododendrons et de magnolias.
+                                Certaines forêts primaires y ont même survécu au fond d'immenses
+                                gouffres karstiques, à l'abri du monde. Des sentiers pittoresques
+                                mènent à des cascades et à des temples anciens, un havre de paix
+                                pour se ressourcer au contact de la nature.
+                            </p>
+                            <a href="https://www.nationalgeographic.fr/environnement/chine-une-foret-primaire-decouverte-dans-un-gouffre-de-pres-de-200-metres-de-profondeur" class="btn" target="_blank" rel="noopener">Plus de détails</a>
+                        </div>
                     </div>
-                    <div class="content">
-                        <h3>01. Forêt de Chine</h3>
-                        <p>
-                            Dans le sud de la Chine, la forêt subtropicale forme un écosystème
-                            dense et foisonnant de bambous, de rhododendrons et de magnolias.
-                            Certaines forêts primaires y ont même survécu au fond d'immenses
-                            gouffres karstiques, à l'abri du monde. Des sentiers pittoresques
-                            mènent à des cascades et à des temples anciens, un havre de paix
-                            pour se ressourcer au contact de la nature.
-                        </p>
-                        <a href="https://www.nationalgeographic.fr/environnement/chine-une-foret-primaire-decouverte-dans-un-gouffre-de-pres-de-200-metres-de-profondeur" class="btn" target="_blank" rel="noopener">Plus de détails</a>
+                    <div class="right-info" aria-hidden="true">
+                        <h1>ne</h1>
+                        <h3>Forêt</h3>
                     </div>
                 </div>
-                <div class="right-info">
-                    <h1>ne</h1>
-                    <h3>Forêt</h3>
+
+                <div class="slide" role="group" aria-roledescription="diapositive" aria-label="2 sur 5">
+                    <img src="japan.jpg" alt="Forêt japonaise couverte de mousse" width="1920" height="1080">
+                    <div class="left-info">
+                        <div class="penetrte-blur" aria-hidden="true">
+                            <h1>Jap</h1>
+                        </div>
+                        <div class="content">
+                            <h3>02. Forêt du Japon</h3>
+                            <p>
+                                Au pied du mont Fuji, la forêt d'Aokigahara a poussé sur une coulée
+                                de lave figée depuis plus de mille ans. Ses racines serpentent sur la
+                                roche volcanique, la mousse recouvre tout et le silence y est presque
+                                total. On y explore aussi des grottes de glace et de vent, vestiges
+                                de l'activité du volcan.
+                            </p>
+                            <a href="https://www.japan-experience.com/fr/decouvrir/hakone/attractions-excursions/foret-aokigahara-region-cinq-lacs" class="btn" target="_blank" rel="noopener">Plus de détails</a>
+                        </div>
+                    </div>
+                    <div class="right-info" aria-hidden="true">
+                        <h1>on</h1>
+                        <h3>Forêt</h3>
+                    </div>
+                </div>
+
+                <div class="slide" role="group" aria-roledescription="diapositive" aria-label="3 sur 5">
+                    <img src="africa.jpg" alt="Forêt tropicale en Afrique centrale" width="1920" height="1080">
+                    <div class="left-info">
+                        <div class="penetrte-blur" aria-hidden="true">
+                            <h1>Afri</h1>
+                        </div>
+                        <div class="content">
+                            <h3>03. Forêt d'Afrique</h3>
+                            <p>
+                                Le bassin du Congo abrite la deuxième plus grande forêt tropicale de
+                                la planète. Sous sa canopée vivent gorilles, chimpanzés, okapis et
+                                éléphants de forêt. Véritable poumon du continent, elle stocke
+                                d'immenses quantités de carbone et fait vivre des millions de personnes,
+                                mais elle reste menacée par la déforestation.
+                            </p>
+                            <a href="https://www.francetvinfo.fr/monde/afrique/republique-democratique-du-congo/les-forets-africaines-sont-elles-en-danger-comme-celle-de-l-amazonie_3604085.html" class="btn" target="_blank" rel="noopener">Plus de détails</a>
+                        </div>
+                    </div>
+                    <div class="right-info" aria-hidden="true">
+                        <h1>que</h1>
+                        <h3>Forêt</h3>
+                    </div>
+                </div>
+
+                <div class="slide" role="group" aria-roledescription="diapositive" aria-label="4 sur 5">
+                    <img src="brazil.jpg" alt="Forêt amazonienne au Brésil" width="1920" height="1080">
+                    <div class="left-info">
+                        <div class="penetrte-blur" aria-hidden="true">
+                            <h1>Bré</h1>
+                        </div>
+                        <div class="content">
+                            <h3>04. Forêt du Brésil</h3>
+                            <p>
+                                L'Amazonie est la plus grande forêt tropicale du monde, et environ
+                                60 % de sa surface se trouve au Brésil. Traversée par le fleuve Amazone,
+                                elle concentre une part immense de la biodiversité terrestre : jaguars,
+                                aras, dauphins roses et des milliers d'espèces d'arbres. Elle joue un rôle
+                                essentiel dans l'équilibre du climat mondial.
+                            </p>
+                            <a href="https://www.lemonde.fr/planete/article/2022/10/02/au-bresil-de-jair-bolsonaro-le-recul-de-la-foret-amazonienne-documente-en-cartes_6144074_3244.html" class="btn" target="_blank" rel="noopener">Plus de détails</a>
+                        </div>
+                    </div>
+                    <div class="right-info" aria-hidden="true">
+                        <h1>sil</h1>
+                        <h3>Forêt</h3>
+                    </div>
+                </div>
+
+                <div class="slide" role="group" aria-roledescription="diapositive" aria-label="5 sur 5">
+                    <img src="serbia.jpg" alt="Forêt de montagne en Serbie" width="1920" height="1080">
+                    <div class="left-info">
+                        <div class="penetrte-blur" aria-hidden="true">
+                            <h1>Ser</h1>
+                        </div>
+                        <div class="content">
+                            <h3>05. Forêt de Serbie</h3>
+                            <p>
+                                La forêt serbe est un trésor naturel situé dans les régions montagneuses
+                                du pays. Des hêtres et épicéas majestueux y abritent cerfs et ours bruns,
+                                entre clairières verdoyantes et rivières cristallines. Un décor idéal
+                                pour la randonnée, l'observation de la faune et la contemplation d'une
+                                nature préservée.
+                            </p>
+                            <a href="https://www.tripadvisor.fr/Attractions-g294471-Activities-c57-t57-Serbia.html" class="btn" target="_blank" rel="noopener">Plus de détails</a>
+                        </div>
+                    </div>
+                    <div class="right-info" aria-hidden="true">
+                        <h1>bie</h1>
+                        <h3>Forêt</h3>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="navigation">
+                <div class="dots"></div>
+                <button type="button" class="pause-btn" aria-label="Mettre en pause le défilement automatique" hidden><i class='bx bx-pause'></i></button>
+                <button type="button" class="nav-btn prev-btn" aria-label="Destination précédente"><i class='bx bx-chevron-left'></i></button>
+                <button type="button" class="nav-btn next-btn" aria-label="Destination suivante"><i class='bx bx-chevron-right'></i></button>
+            </div>
+        </section>
+
+        <!-- ===================== Destinations ===================== -->
+        <section class="section destinations" id="destinations" aria-labelledby="destinations-title">
+            <div class="container">
+                <div class="section-head reveal">
+                    <h2 id="destinations-title">Cinq forêts, cinq mondes</h2>
+                    <p class="lead">Des gouffres de Chine aux montagnes de Serbie, chaque forêt a son climat, sa faune et ses sentiers. Voici l'essentiel pour les découvrir.</p>
+                </div>
+
+                <div class="forest-list">
+                    <article class="forest reveal">
+                        <div class="forest-media">
+                            <img src="china.jpg" alt="Végétation dense d'une forêt chinoise" width="1920" height="1080" loading="lazy">
+                        </div>
+                        <div class="forest-body">
+                            <p class="forest-num" aria-hidden="true">01</p>
+                            <h3>Forêt de Chine</h3>
+                            <p class="forest-text">Dans le Guangxi, des spéléologues ont découvert en 2022 une forêt primaire intacte au fond d'un gouffre de près de 200 mètres de profondeur.</p>
+                            <dl class="forest-facts">
+                                <div><dt>Où</dt><dd>Sud de la Chine (Guangxi, Yunnan)</dd></div>
+                                <div><dt>À voir</dt><dd>Bambouseraies, gouffres karstiques, cascades</dd></div>
+                                <div><dt>Quand</dt><dd>Au printemps et en automne</dd></div>
+                            </dl>
+                            <div class="forest-actions">
+                                <a href="#reservation" class="btn btn-ghost" data-forest="chine">Préparer une visite</a>
+                                <a href="https://www.nationalgeographic.fr/environnement/chine-une-foret-primaire-decouverte-dans-un-gouffre-de-pres-de-200-metres-de-profondeur" class="text-link" target="_blank" rel="noopener">Lire l'article <i class='bx bx-link-external' aria-hidden="true"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="forest reveal">
+                        <div class="forest-media">
+                            <img src="japan.jpg" alt="Sous-bois moussu au pied du mont Fuji" width="1920" height="1080" loading="lazy">
+                        </div>
+                        <div class="forest-body">
+                            <p class="forest-num" aria-hidden="true">02</p>
+                            <h3>Forêt du Japon</h3>
+                            <p class="forest-text">Née sur la lave d'une éruption du mont Fuji en 864, la forêt d'Aokigahara est si dense et si calme qu'on la surnomme la « mer d'arbres ».</p>
+                            <dl class="forest-facts">
+                                <div><dt>Où</dt><dd>Préfecture de Yamanashi, au pied du mont Fuji</dd></div>
+                                <div><dt>À voir</dt><dd>Sol de lave couvert de mousse, grottes de glace et du vent</dd></div>
+                                <div><dt>Quand</dt><dd>Du printemps à l'automne</dd></div>
+                            </dl>
+                            <div class="forest-actions">
+                                <a href="#reservation" class="btn btn-ghost" data-forest="japon">Préparer une visite</a>
+                                <a href="https://www.japan-experience.com/fr/decouvrir/hakone/attractions-excursions/foret-aokigahara-region-cinq-lacs" class="text-link" target="_blank" rel="noopener">Lire l'article <i class='bx bx-link-external' aria-hidden="true"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="forest reveal">
+                        <div class="forest-media">
+                            <img src="africa.jpg" alt="Grands arbres d'une forêt d'Afrique centrale" width="1920" height="1080" loading="lazy">
+                        </div>
+                        <div class="forest-body">
+                            <p class="forest-num" aria-hidden="true">03</p>
+                            <h3>Forêt d'Afrique</h3>
+                            <p class="forest-text">Le bassin du Congo est le deuxième plus grand massif de forêt tropicale au monde. Il s'étend sur six pays d'Afrique centrale.</p>
+                            <dl class="forest-facts">
+                                <div><dt>Où</dt><dd>Afrique centrale (RD Congo, Congo, Gabon, Cameroun…)</dd></div>
+                                <div><dt>À voir</dt><dd>Gorilles des plaines, okapis, éléphants de forêt</dd></div>
+                                <div><dt>Quand</dt><dd>En saison sèche, qui varie selon les pays</dd></div>
+                            </dl>
+                            <div class="forest-actions">
+                                <a href="#reservation" class="btn btn-ghost" data-forest="afrique">Préparer une visite</a>
+                                <a href="https://www.francetvinfo.fr/monde/afrique/republique-democratique-du-congo/les-forets-africaines-sont-elles-en-danger-comme-celle-de-l-amazonie_3604085.html" class="text-link" target="_blank" rel="noopener">Lire l'article <i class='bx bx-link-external' aria-hidden="true"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="forest reveal">
+                        <div class="forest-media">
+                            <img src="brazil.jpg" alt="Forêt amazonienne vue de l'intérieur" width="1920" height="1080" loading="lazy">
+                        </div>
+                        <div class="forest-body">
+                            <p class="forest-num" aria-hidden="true">04</p>
+                            <h3>Forêt du Brésil</h3>
+                            <p class="forest-text">Environ 60 % de l'Amazonie, la plus grande forêt tropicale du monde, se trouve au Brésil. C'est l'un des plus grands réservoirs de vie de la planète.</p>
+                            <dl class="forest-facts">
+                                <div><dt>Où</dt><dd>Nord du Brésil (Amazonas, Pará)</dd></div>
+                                <div><dt>À voir</dt><dd>Dauphins roses, aras, rencontre des eaux près de Manaus</dd></div>
+                                <div><dt>Quand</dt><dd>De juin à novembre, en saison sèche</dd></div>
+                            </dl>
+                            <div class="forest-actions">
+                                <a href="#reservation" class="btn btn-ghost" data-forest="bresil">Préparer une visite</a>
+                                <a href="https://www.lemonde.fr/planete/article/2022/10/02/au-bresil-de-jair-bolsonaro-le-recul-de-la-foret-amazonienne-documente-en-cartes_6144074_3244.html" class="text-link" target="_blank" rel="noopener">Lire l'article <i class='bx bx-link-external' aria-hidden="true"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="forest reveal">
+                        <div class="forest-media">
+                            <img src="serbia.jpg" alt="Montagnes boisées au-dessus d'un canyon en Serbie" width="1920" height="1080" loading="lazy">
+                        </div>
+                        <div class="forest-body">
+                            <p class="forest-num" aria-hidden="true">05</p>
+                            <h3>Forêt de Serbie</h3>
+                            <p class="forest-text">À l'ouest du pays, le parc national de Tara protège des forêts de hêtres, de sapins et d'épicéas qui dominent le canyon de la Drina.</p>
+                            <dl class="forest-facts">
+                                <div><dt>Où</dt><dd>Ouest de la Serbie (parc national de Tara)</dd></div>
+                                <div><dt>À voir</dt><dd>Épicéa de Pančić (espèce endémique), ours bruns, canyon de la Drina</dd></div>
+                                <div><dt>Quand</dt><dd>De mai à octobre</dd></div>
+                            </dl>
+                            <div class="forest-actions">
+                                <a href="#reservation" class="btn btn-ghost" data-forest="serbie">Préparer une visite</a>
+                                <a href="https://www.tripadvisor.fr/Attractions-g294471-Activities-c57-t57-Serbia.html" class="text-link" target="_blank" rel="noopener">Voir les sites naturels <i class='bx bx-link-external' aria-hidden="true"></i></a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== Réservation ===================== -->
+        <section class="section reservation" id="reservation" aria-labelledby="reservation-title">
+            <div class="container split">
+                <div class="split-intro reveal">
+                    <h2 id="reservation-title">Réservation</h2>
+                    <p class="lead">Choisissez une forêt, une date et le nombre de voyageurs pour préparer votre découverte.</p>
+                </div>
+
+                <form class="form glass-panel reveal" id="reservation-form" novalidate>
+                    <div class="form-grid">
+                        <div class="field">
+                            <label for="res-forest">Forêt</label>
+                            <select id="res-forest" name="foret" required data-missing="Choisissez une forêt." aria-describedby="res-forest-error">
+                                <option value="">Choisir une forêt</option>
+                                <option value="chine">Forêt de Chine</option>
+                                <option value="japon">Forêt du Japon</option>
+                                <option value="afrique">Forêt d'Afrique</option>
+                                <option value="bresil">Forêt du Brésil</option>
+                                <option value="serbie">Forêt de Serbie</option>
+                            </select>
+                            <p class="field-error" id="res-forest-error"></p>
+                        </div>
+
+                        <div class="field">
+                            <label for="res-date">Date de départ</label>
+                            <input type="date" id="res-date" name="date" required data-missing="Choisissez une date de départ." aria-describedby="res-date-error">
+                            <p class="field-error" id="res-date-error"></p>
+                        </div>
+
+                        <div class="field">
+                            <label for="res-people">Voyageurs</label>
+                            <input type="number" id="res-people" name="voyageurs" min="1" max="12" step="1" value="2" inputmode="numeric" required data-missing="Indiquez le nombre de voyageurs." aria-describedby="res-people-error">
+                            <p class="field-error" id="res-people-error"></p>
+                        </div>
+
+                        <div class="field">
+                            <label for="res-name">Nom</label>
+                            <input type="text" id="res-name" name="nom" autocomplete="name" required data-missing="Indiquez votre nom." aria-describedby="res-name-error">
+                            <p class="field-error" id="res-name-error"></p>
+                        </div>
+
+                        <div class="field field-full">
+                            <label for="res-email">E-mail</label>
+                            <input type="email" id="res-email" name="email" autocomplete="email" placeholder="vous@exemple.com" required data-missing="Indiquez votre adresse e-mail." aria-describedby="res-email-error">
+                            <p class="field-error" id="res-email-error"></p>
+                        </div>
+
+                        <div class="field field-full">
+                            <label for="res-message">Message <span class="optional">(facultatif)</span></label>
+                            <textarea id="res-message" name="message" rows="3" placeholder="Une envie particulière, une question…"></textarea>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn">Envoyer la demande</button>
+                    <p class="form-status" role="status"></p>
+                </form>
+            </div>
+        </section>
+
+        <!-- ===================== Services ===================== -->
+        <section class="section services" id="services" aria-labelledby="services-title">
+            <div class="container services-grid">
+                <div class="services-main reveal">
+                    <h2 id="services-title">Nos services</h2>
+                    <p class="lead">Tout ce qu'il faut pour découvrir ces forêts sans les abîmer.</p>
+
+                    <ol class="service-list">
+                        <li>
+                            <span class="service-num" aria-hidden="true">01.</span>
+                            <div>
+                                <h3>Balades guidées</h3>
+                                <p>Des guides locaux qui connaissent chaque sentier, chaque arbre et chaque chant d'oiseau.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="service-num" aria-hidden="true">02.</span>
+                            <div>
+                                <h3>Observation de la faune</h3>
+                                <p>Des sorties à l'aube ou au crépuscule, quand les animaux sont les plus actifs, toujours à bonne distance.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="service-num" aria-hidden="true">03.</span>
+                            <div>
+                                <h3>Hébergements écoresponsables</h3>
+                                <p>Lodges, refuges et maisons d'hôtes choisis pour leur faible impact sur la forêt.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="service-num" aria-hidden="true">04.</span>
+                            <div>
+                                <h3>Ateliers nature</h3>
+                                <p>Comprendre le rôle des forêts pour le climat et apprendre les gestes qui les protègent.</p>
+                            </div>
+                        </li>
+                    </ol>
+                </div>
+
+                <aside class="glass-panel gestures reveal" aria-labelledby="gestures-title">
+                    <h3 id="gestures-title">Les bons gestes en forêt</h3>
+                    <ul class="check-list">
+                        <li><i class='bx bx-check' aria-hidden="true"></i>Rester sur les sentiers balisés.</li>
+                        <li><i class='bx bx-check' aria-hidden="true"></i>Remporter tous ses déchets.</li>
+                        <li><i class='bx bx-check' aria-hidden="true"></i>Observer les animaux de loin, sans jamais les nourrir.</li>
+                        <li><i class='bx bx-check' aria-hidden="true"></i>Laisser plantes, fleurs et pierres à leur place.</li>
+                        <li><i class='bx bx-check' aria-hidden="true"></i>Ne jamais allumer de feu.</li>
+                    </ul>
+                    <p class="fact">
+                        Les forêts couvrent <strong>31 % des terres émergées</strong> et abritent 80 % des espèces d'amphibiens,
+                        75 % des oiseaux et 68 % des mammifères. Pourtant, environ <strong>10 millions d'hectares</strong>
+                        disparaissent chaque année.
+                        <span class="source">Source : FAO et PNUE, La situation des forêts du monde, 2020</span>
+                    </p>
+                </aside>
+            </div>
+        </section>
+
+        <!-- ===================== Contact ===================== -->
+        <section class="section contact" id="contact" aria-labelledby="contact-title">
+            <div class="container split">
+                <div class="split-intro reveal">
+                    <h2 id="contact-title">Contact</h2>
+                    <p class="lead">Une question sur une forêt, une idée de destination ou une remarque sur le site ? Écrivez-nous.</p>
+                </div>
+
+                <form class="form reveal" id="contact-form" novalidate>
+                    <div class="form-grid">
+                        <div class="field">
+                            <label for="contact-name">Nom</label>
+                            <input type="text" id="contact-name" name="nom" autocomplete="name" required data-missing="Indiquez votre nom." aria-describedby="contact-name-error">
+                            <p class="field-error" id="contact-name-error"></p>
+                        </div>
+
+                        <div class="field">
+                            <label for="contact-email">E-mail</label>
+                            <input type="email" id="contact-email" name="email" autocomplete="email" placeholder="vous@exemple.com" required data-missing="Indiquez votre adresse e-mail." aria-describedby="contact-email-error">
+                            <p class="field-error" id="contact-email-error"></p>
+                        </div>
+
+                        <div class="field field-full">
+                            <label for="contact-message">Message</label>
+                            <textarea id="contact-message" name="message" rows="5" required data-missing="Écrivez votre message." aria-describedby="contact-message-error"></textarea>
+                            <p class="field-error" id="contact-message-error"></p>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn">Envoyer le message</button>
+                    <p class="form-status" role="status"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===================== Pied de page ===================== -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <a href="#accueil" class="logo">Tour.</a>
+                <p>Découvrir les forêts du monde, et les préserver.</p>
+            </div>
+
+            <nav class="footer-nav" aria-label="Liens du pied de page">
+                <a href="#destinations">Destinations</a>
+                <a href="#reservation">Réservation</a>
+                <a href="#services">Services</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="footer-share">
+                <p>Partager</p>
+                <div class="share-links">
+                    <a href="https://twitter.com/intent/tweet?text=La%20Nature%20%E2%80%93%20cinq%20for%C3%AAts%20du%20monde%20%C3%A0%20d%C3%A9couvrir&amp;url=https%3A%2F%2Fpdha8.github.io%2FLa_Nature%2F" target="_blank" rel="noopener" aria-label="Partager sur X (Twitter)"><i class='bx bxl-twitter'></i></a>
+                    <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fpdha8.github.io%2FLa_Nature%2F" target="_blank" rel="noopener" aria-label="Partager sur Facebook"><i class='bx bxl-facebook-circle'></i></a>
+                    <a href="https://wa.me/?text=La%20Nature%20%E2%80%93%20cinq%20for%C3%AAts%20du%20monde%20%C3%A0%20d%C3%A9couvrir%20https%3A%2F%2Fpdha8.github.io%2FLa_Nature%2F" target="_blank" rel="noopener" aria-label="Partager sur WhatsApp"><i class='bx bxl-whatsapp'></i></a>
+                    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fpdha8.github.io%2FLa_Nature%2F" target="_blank" rel="noopener" aria-label="Partager sur LinkedIn"><i class='bx bxl-linkedin'></i></a>
                 </div>
             </div>
 
-            <div class="slide">
-                <img src="japan.jpg" alt="Forêt japonaise couverte de mousse">
-                <div class="left-info">
-                    <div class="penetrte-blur">
-                        <h1>Jap</h1>
-                    </div>
-                    <div class="content">
-                        <h3>02. Forêt du Japon</h3>
-                        <p>
-                            Au pied du mont Fuji, la forêt d'Aokigahara a poussé sur une coulée
-                            de lave figée depuis plus de mille ans. Ses racines serpentent sur la
-                            roche volcanique, la mousse recouvre tout et le silence y est presque
-                            total. On y explore aussi des grottes de glace et de vent, vestiges
-                            de l'activité du volcan.
-                        </p>
-                        <a href="https://www.japan-experience.com/fr/decouvrir/hakone/attractions-excursions/foret-aokigahara-region-cinq-lacs" class="btn" target="_blank" rel="noopener">Plus de détails</a>
-                    </div>
-                </div>
-                <div class="right-info">
-                    <h1>on</h1>
-                    <h3>Forêt</h3>
-                </div>
-            </div>
-
-            <div class="slide">
-                <img src="africa.jpg" alt="Forêt tropicale en Afrique centrale">
-                <div class="left-info">
-                    <div class="penetrte-blur">
-                        <h1>Afri</h1>
-                    </div>
-                    <div class="content">
-                        <h3>03. Forêt d'Afrique</h3>
-                        <p>
-                            Le bassin du Congo abrite la deuxième plus grande forêt tropicale de
-                            la planète. Sous sa canopée vivent gorilles, chimpanzés, okapis et
-                            éléphants de forêt. Véritable poumon du continent, elle stocke
-                            d'immenses quantités de carbone et fait vivre des millions de personnes,
-                            mais elle reste menacée par la déforestation.
-                        </p>
-                        <a href="https://www.francetvinfo.fr/monde/afrique/republique-democratique-du-congo/les-forets-africaines-sont-elles-en-danger-comme-celle-de-l-amazonie_3604085.html" class="btn" target="_blank" rel="noopener">Plus de détails</a>
-                    </div>
-                </div>
-                <div class="right-info">
-                    <h1>que</h1>
-                    <h3>Forêt</h3>
-                </div>
-            </div>
-
-            <div class="slide">
-                <img src="brazil.jpg" alt="Forêt amazonienne au Brésil">
-                <div class="left-info">
-                    <div class="penetrte-blur">
-                        <h1>Bré</h1>
-                    </div>
-                    <div class="content">
-                        <h3>04. Forêt du Brésil</h3>
-                        <p>
-                            L'Amazonie est la plus grande forêt tropicale du monde, et environ
-                            60 % de sa surface se trouve au Brésil. Traversée par le fleuve Amazone,
-                            elle concentre une part immense de la biodiversité terrestre : jaguars,
-                            aras, dauphins roses et des milliers d'espèces d'arbres. Elle joue un rôle
-                            essentiel dans l'équilibre du climat mondial.
-                        </p>
-                        <a href="https://www.lemonde.fr/planete/article/2022/10/02/au-bresil-de-jair-bolsonaro-le-recul-de-la-foret-amazonienne-documente-en-cartes_6144074_3244.html" class="btn" target="_blank" rel="noopener">Plus de détails</a>
-                    </div>
-                </div>
-                <div class="right-info">
-                    <h1>sil</h1>
-                    <h3>Forêt</h3>
-                </div>
-            </div>
-
-            <div class="slide">
-                <img src="serbia.jpg" alt="Forêt de montagne en Serbie">
-                <div class="left-info">
-                    <div class="penetrte-blur">
-                        <h1>Ser</h1>
-                    </div>
-                    <div class="content">
-                        <h3>05. Forêt de Serbie</h3>
-                        <p>
-                            La forêt serbe est un trésor naturel situé dans les régions montagneuses
-                            du pays. Des hêtres et épicéas majestueux y abritent cerfs et ours bruns,
-                            entre clairières verdoyantes et rivières cristallines. Un décor idéal
-                            pour la randonnée, l'observation de la faune et la contemplation d'une
-                            nature préservée.
-                        </p>
-                        <a href="https://www.tripadvisor.fr/Attractions-g294471-Activities-c57-t57-Serbia.html" class="btn" target="_blank" rel="noopener">Plus de détails</a>
-                    </div>
-                </div>
-                <div class="right-info">
-                    <h1>bie</h1>
-                    <h3>Forêt</h3>
-                </div>
-            </div>
-
+            <p class="copyright">© <span data-year>2026</span> La Nature · Projet de <a href="https://github.com/pdha8/La_Nature" target="_blank" rel="noopener">pdha8</a></p>
         </div>
-
-        <div class="navigation">
-            <div class="dots" role="tablist" aria-label="Choisir une destination"></div>
-            <button type="button" class="prev-btn" aria-label="Destination précédente"><i class='bx bx-chevron-left'></i></button>
-            <button type="button" class="next-btn" aria-label="Destination suivante"><i class='bx bx-chevron-right'></i></button>
-        </div>
-
-    </section>
+    </footer>
 
     <script src="script.js"></script>
 </body>
