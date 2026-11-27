@@ -131,7 +131,8 @@
 }
 
 .penetrte-blur h1 {
-    font-size: 250px;
+    font-size: clamp(60px, 17vw, 250px);
+    line-height: 1.1;
     text-shadow: 0 0 10px rgba(255, 255 , 255, .8);
 
 }
@@ -153,8 +154,11 @@
 }
 
 .content p {
+    max-width: 560px;
     font-size: 16px;
+    line-height: 1.6;
     margin: 10px 0 15px;
+    text-shadow: 0 0 8px rgba(0, 0, 0, .35);
 }
 
 .content .btn {
@@ -197,7 +201,8 @@
 
 
 .right-info h1 {
-    font-size: 250px; 
+    font-size: clamp(60px, 17vw, 250px);
+    line-height: 1.1;
     color: #fff;
     text-shadow: 
     0 1px 0 #ccc,
@@ -223,7 +228,7 @@
 
 .right-info h3 {
     position: absolute;
-    font-size: 80px;
+    font-size: clamp(32px, 5.5vw, 80px);
     color: #fff;
     text-shadow: 0 0 10px rgba(0, 0, 0, .5);
     transform: translateY(150%);
@@ -236,14 +241,17 @@
     bottom: 8%;
     right: 5%;
     z-index: 99;
+    display: flex;
+    align-items: center;
 }
 
-.navigation span {
+.navigation button {
     display: inline-flex;
     justify-content: center;
     align-items: center;
     width: 50px;
     height: 50px;
+    padding: 0;
     background: #fff;
     border: 2px solid #fff;
     border-radius: 6px;
@@ -253,30 +261,136 @@
     transition: .5s;
 }
 
-
-.navigation span:nth-child(1) {
-    background: transparent;
-}
-
-.navigation span:nth-child(1):hover {
-    background: #fff;
-}
-
-.navigation span i {
+.navigation button i {
     font-size: 45px;
     color: #444;
     transition: .5s;
-
 }
 
-.navigation span:nth-child(1) i {
+.navigation .prev-btn {
+    background: transparent;
+}
+
+.navigation .prev-btn:hover {
+    background: #fff;
+}
+
+.navigation .prev-btn i {
     color: #fff;
 }
 
-.navigation span:nth-child(1):hover i {
+.navigation .prev-btn:hover i {
     color: #444;
 }
 
+.navigation button:focus-visible,
+.content .btn:focus-visible,
+.dots .dot:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 3px;
+}
 
+/* Points indicateurs */
+.dots {
+    display: flex;
+    gap: 10px;
+}
 
+.navigation .dots .dot {
+    width: 12px;
+    height: 12px;
+    margin: 0;
+    border-radius: 50%;
+    background: transparent;
+    box-shadow: 0 0 6px rgba(0, 0, 0, .4);
+}
 
+.navigation .dots .dot.active,
+.navigation .dots .dot:hover {
+    background: #fff;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 1100px) {
+    .social-media {
+        display: none;
+    }
+
+    .header {
+        justify-content: space-between;
+    }
+}
+
+@media (max-width: 768px) {
+    .header {
+        padding: 20px 5%;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .navbar a {
+        font-size: 14px;
+        margin-left: 14px;
+    }
+
+    /* Le grand titre remonte pour laisser la place au texte */
+    .left-info .penetrte-blur,
+    .slide .right-info {
+        align-items: flex-start;
+        padding-top: 22vh;
+    }
+
+    .slide .right-info {
+        flex-direction: column;
+    }
+
+    .right-info h3 {
+        position: static;
+        transform: none;
+        margin-top: 4px;
+    }
+
+    .left-info .content {
+        left: 5vw;
+        bottom: 15%;
+        width: 90vw;
+    }
+
+    .content p {
+        font-size: 14px;
+    }
+
+    .navigation {
+        right: auto;
+        left: 5vw;
+        bottom: 4%;
+    }
+
+    .navigation button {
+        width: 40px;
+        height: 40px;
+        margin-left: 12px;
+    }
+
+    .navigation button i {
+        font-size: 32px;
+    }
+
+    .dots {
+        margin-right: 6px;
+    }
+}
+
+@media (max-width: 520px) {
+    .navbar {
+        display: none;
+    }
+
+    .content p {
+        font-size: 13px;
+        line-height: 1.45;
+    }
+}
